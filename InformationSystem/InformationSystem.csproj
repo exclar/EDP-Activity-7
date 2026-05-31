@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <StartupObject>InformationSystem.Program</StartupObject>
+    <RootNamespace>InformationSystem</RootNamespace>
+    <AssemblyName>InformationSystem</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ApplicationConfiguration Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Templates\*.xlsx" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Assets\The_fragmenrt_remastered.png" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="BCrypt.Net-Next" Version="4.0.3" />
+    <PackageReference Include="EPPlus" Version="7.5.2" />
+    <PackageReference Include="MySqlConnector" Version="2.4.0" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.0" />
+  </ItemGroup>
+</Project>
